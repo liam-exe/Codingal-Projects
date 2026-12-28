@@ -6,7 +6,7 @@ print("Set B: ",b)
 c={'blue','pink','red'}
 print("Set C: ",c)
 
-set_intsec=a & b & c
+set_intsec=a.intersection(b,c)
 print("Set after intersection",set_intsec)
 
 #union (adding)
